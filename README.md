@@ -33,6 +33,7 @@ Create a .env file in the root directory:
 code//
 
 VT_API_KEY=your_virustotal_api_key_here
+
 GOOGLE_API_KEY=your_google_safe_browsing_api_key_here
 
 Run the Application:
